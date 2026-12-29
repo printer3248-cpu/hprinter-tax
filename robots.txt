@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://tax.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:59f329a03edbf7d6f250fd2d2092b47124d88ce43cc2c1c547dd3a38f9bc3687:i3Hu0ijEVrd9Rc8kwQ372g==
