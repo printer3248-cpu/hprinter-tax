@@ -241,3 +241,15 @@ tbody td:last-child{white-space:nowrap;font-weight:800;color:var(--brand)}
 .std-block .section-head{margin-bottom:18px}
 .std-block .section-head h2{font-size:clamp(20px,2.3vw,26px)}
 .std-block .table-note{margin-top:12px}
+
+/* 2027-01-01 AI 검색 개선: 업종 상호 링크 섹션 */
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.rel-col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;box-shadow:var(--shadow-sm)}
+.rel-col h3{font-size:16.5px;margin:0 0 12px;color:var(--ink)}
+.rel-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rel-col li{border-top:1px dashed var(--line);padding-top:10px}
+.rel-col li:first-child{border-top:0;padding-top:0}
+.rel-col a{display:block;font-weight:700;font-size:14.5px;line-height:1.5;color:var(--brand);text-decoration:none}
+.rel-col a:hover{text-decoration:underline}
+.rel-col span{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.5}
+@media(max-width:900px){.rel-grid{grid-template-columns:1fr}}
